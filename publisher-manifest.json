@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "ff5dad417da21abe7887c402",
+  "owner": "cwkfnyqmm",
+  "repo": "page-8775e31cf20cb3e0775cf926",
+  "title": "Shadowsocks",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "8775e31cf20cb3e0775cf926",
+      "a": "Shadowsocks",
+      "b": "2027最新官网",
+      "entity": "Shadowsocks",
+      "brand": "Shadowsocks",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "5f4b3a1e45d9cb859662961cee08e92dc9ee41d565347dc00691be130b60f736",
+      "content": {
+        "primary_entity": "Shadowsocks",
+        "keyword1": "Shadowsocks",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "不同系统对应不同客户端，请按设备类型选择并参照文档配置订阅。",
+          "AI_CLIENTS_TITLE": "客户端安装参考",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定档位，参照客户端文档完成订阅配置。",
+          "AI_CLOSING_TITLE": "选对套餐，连接更顺畅",
+          "AI_DESCRIPTION": "，定位为面向个人与团队的海外网络加速服务。套餐按流量、设备数量与线路类型划分，基础版适合轻度用户，旗舰版提供 IPLC 专线，团队版支持二十台设备与定制路由。选择时可根据日常用量与终端数量匹配对应档位。",
+          "AI_FEATURES_INTRO": "从终端数量、月流量与线路类型三个维度匹配套餐。",
+          "AI_FEATURES_TITLE": "套餐与适配要点",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，覆盖手机、平板与桌面端。",
+          "AI_FEATURE_TEXT_2": "基础版 100GB/月，旗舰版 300GB/月，团队版 1000GB/月，按实际用量匹配。",
+          "AI_FEATURE_TEXT_3": "旗舰版含 IPLC 专线游戏加速优化，团队版提供 VIP 专属高带宽节点。",
+          "AI_FEATURE_TITLE_1": "按设备数选套餐",
+          "AI_FEATURE_TITLE_2": "按流量定档位",
+          "AI_FEATURE_TITLE_3": "按线路选体验",
+          "AI_GUIDE_INTRO": "从选套餐到客户端配置，按顺序完成即可使用。",
+          "AI_GUIDE_TITLE": "三步完成配置",
+          "AI_HERO_INTRO": "Shadowsocks 以轻量级代理协议为核心，适合日常浏览、流媒体访问与跨境办公加速。按设备数量与流量需求选择基础版、旗舰版或团队版，即可获得对应的节点池与线路优化。",
+          "AI_HERO_SUBTITLE": "轻量代理，稳定连接体验",
+          "AI_HIGHLIGHT_1": "轻量协议，配置简单",
+          "AI_HIGHLIGHT_2": "多档套餐适配不同设备",
+          "AI_HIGHLIGHT_3": "流媒体与专线节点可选",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，年付 ¥150；旗舰版 ¥35/月，年付 ¥350；团队版 ¥85/月，年付 ¥850。可按流量与设备数选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，在基础版、旗舰版、团队版中选定合适档位。",
+          "AI_STEP_TEXT_2": "确认客户端系统版本与套餐设备上限，准备对应的订阅配置信息。",
+          "AI_STEP_TEXT_3": "依照所选客户端文档导入订阅，完成节点选择与连接测试。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "Shadowsocks 加速方案",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备；团队版每月 1000GB、支持 20 台设备。按年付分别仅需 ¥150、¥350、¥850。",
+          "AI_FAQ_ANSWER_2": "在所选套餐的设备数量上限内，手机、电脑、平板可同时连接。超出上限需升级套餐或减少在线设备数量。",
+          "AI_FAQ_ANSWER_3": "旗舰版包含 IPLC 专线游戏加速优化，适合对延迟敏感的游戏与实时应用；基础版使用普通线路节点池，适合日常浏览和流媒体。",
+          "AI_FAQ_ANSWER_4": "选择套餐后，将订阅链接或配置信息导入对应客户端，按客户端文档完成服务器地址、加密方式和端口的填写即可。",
+          "AI_FAQ_ANSWER_5": "旗舰版提供 7x24 优先工单支持，团队版配备专属客户经理服务，基础版通过常规工单渠道处理问题。",
+          "AI_FAQ_QUESTION_1": "不同套餐的流量和设备数量有什么区别？",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时在几台设备上使用？",
+          "AI_FAQ_QUESTION_3": "旗舰版的 IPLC 专线适合哪些场景？",
+          "AI_FAQ_QUESTION_4": "如何把订阅配置到客户端里？",
+          "AI_FAQ_QUESTION_5": "各套餐的支持服务有什么不同？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "leliyi.cn",
+    "host": "leliyi.cn"
+  },
+  "file_hashes": {
+    "index.html": "19d314701d9d59298ee3f9b86dc7453f788b2fcd7ed3ea4d84df3a39b4716c9e",
+    "sitemap.xml": "0469bd4349f105e76327f91a5804fed9fb059294fdbe402aff1cc188a4a9ca0d",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "750d516005769a13f13ab3a0d4e88e6235921186a73b5cd139aa169a95c01d15",
+    "robots.txt": "dff7e8b38810b210a53d2c408cd6722a88dee5ba62fa631cfd6e59dc0d2cc492",
+    "00e5bb6613917eb5001bc4eb3961cbbe.txt": "1b8a0cf40807fe4cf1f24aebe11ad61ff63b746672b1d3b6f71f0dfeb6fa1052"
+  },
+  "revision": "a64bf730deaff37aabe472be20cfaea1ea4aec7002ecc0ec83798f6a409fe13c"
+}
